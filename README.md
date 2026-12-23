@@ -310,7 +310,7 @@ This generates a `daily_fix_messages.json` file with all FIX messages.
 
 This screenshot is automatically captured at 9:30 AM UTC each day after the daily FIX producer fetches the latest top 5 cryptocurrencies and top 5 stocks. It displays the real-time trade monitoring dashboard with current market data.
 
-![img.png](dashboard/img.png?v=c2013d756cf9)
+![img.png](dashboard/img.png?v=b9b446c0f40d)
 
 **Last Updated:** Check the git commit history for the most recent update timestamp.
 
